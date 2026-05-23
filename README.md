@@ -18,6 +18,9 @@ Todos os direitos de marcas e referências visuais pertencem aos seus respectivo
 <img align="left" width="284" height="597" alt="3" src="https://github.com/user-attachments/assets/af94b3fd-d344-41c5-91a3-153c98f2fa03" />
 <img width="284" height="597" alt="4" src="https://github.com/user-attachments/assets/587ff3de-0c7d-4872-97be-52e2a25ad7e7" />
 
+<img width="1550" height="884" alt="Captura de tela 2026-05-23 144239" src="https://github.com/user-attachments/assets/443c455d-ecd4-4d1d-b803-5b585a985588" />
+
+
 ---
 
 ## Features
